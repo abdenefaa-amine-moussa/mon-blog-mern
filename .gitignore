@@ -1,0 +1,8 @@
+# Dependances & Build
+node_modules/
+dist/
+
+# Secrets d'environnement (NE JAMAIS COMMITTER DANS GIT !)
+.env
+.env.local
+.env.production
