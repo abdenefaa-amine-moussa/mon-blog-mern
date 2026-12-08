@@ -39,9 +39,8 @@ stockes en memoire (comme dans le TP) ; seule la connexion/sonde Atlas est branc
    Puis remettez a jour `CORS_ORIGINS` sur Render : `http://localhost:5173,https://<votre-front>.vercel.app`.
 
 ### URLs live (Defi 3 — a completer apres votre deploiement)
-- Front (Vercel) : `https://....vercel.app`
-- API (Render) : `https://....onrender.com/api/health`
-
+- Front (Vercel) : https://mon-blog-mern.vercel.app
+- API (Render) : https://mon-blog-mern-y8uq.onrender.com/api/health
 ## Points de controle
 1. `POST /api/ai/draft` sans `Authorization: Bearer` -> 401.
 2. Brouillon Gemini : 3 paragraphes, texte brut (le serveur retire aussi `**` et `#`).
